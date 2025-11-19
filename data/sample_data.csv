@@ -1,0 +1,8 @@
+customer_id,age,salary,product_category,last_purchase_date
+1,34,75000.50,Electronics,2023-10-25
+2,27,52000.00,Books,2023-11-01
+3,,48000.75,Electronics,2023-09-15
+4,45,110000.00,Home,2023-11-05
+5,31,61000.00,Books,
+2,27,52000.00,Books,2023-11-01
+6,150,-5000.00,Fashion,2023-10-30
